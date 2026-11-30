@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <circle cx="300" cy="205" r="135" fill="#84cc16" opacity="0.12"/>
+  <rect x="170" y="115" width="260" height="185" rx="22" fill="#1e293b" stroke="#84cc16" stroke-width="4"/>
+  <path d="M230 115 L230 88 L370 88 L370 115" fill="none" stroke="#94a3b8" stroke-width="14" stroke-linecap="round"/>
+  <rect x="198" y="145" width="120" height="65" rx="10" fill="#022c22" stroke="#4ade80" stroke-width="2"/>
+  <text x="258" y="184" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#a3e635">100%</text>
+  <path d="M365 148 L345 182 L363 182 L352 212 L385 174 L366 174 Z" fill="#fb923c"/>
+  <circle cx="225" cy="250" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="3"/>
+  <circle cx="280" cy="250" r="18" fill="#0f172a" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="325" y="238" width="75" height="24" rx="6" fill="#84cc16"/>
+  <rect x="24" y="24" rx="12" width="160" height="34" fill="#a3e635"/>
+  <text x="104" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#022c22">ECO POWER 1000W</text>
+</svg>

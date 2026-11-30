@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0f172a"/>
+  <circle cx="300" cy="200" r="145" fill="#a3e635" opacity="0.10"/>
+  <path d="M205 110 L265 95 L300 170 L335 95 L395 110 L425 265 L370 280 L360 355 L240 355 L230 280 L175 265 Z" fill="#022c22" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M265 95 L300 195 L335 95 Z" fill="#ffffff"/>
+  <path d="M282 115 L318 128 L318 115 L282 128 Z" fill="#fb923c"/>
+  <rect x="24" y="24" rx="12" width="170" height="34" fill="#fb923c"/>
+  <text x="109" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">TAILORED TUXEDO</text>
+</svg>

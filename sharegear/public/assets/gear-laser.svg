@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0f172a"/>
+  <line x1="0" y1="190" x2="600" y2="190" stroke="#a3e635" stroke-width="3" stroke-dasharray="10 6"/>
+  <line x1="300" y1="0" x2="300" y2="400" stroke="#a3e635" stroke-width="3" stroke-dasharray="10 6"/>
+  <rect x="235" y="140" width="130" height="125" rx="20" fill="#065f46" stroke="#a3e635" stroke-width="4"/>
+  <circle cx="300" cy="190" r="24" fill="#022c22" stroke="#a3e635" stroke-width="4"/>
+  <circle cx="300" cy="190" r="10" fill="#a3e635"/>
+  <path d="M260 265 L210 365 M340 265 L390 365 M300 265 L300 370" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+  <rect x="24" y="24" rx="12" width="170" height="34" fill="#a3e635"/>
+  <text x="109" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#022c22">4D LASER LEVEL</text>
+</svg>

@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>แชร์เกียร์ (SHAREGEAR) — เปิดประสบการณ์ใหม่! ไม่ต้องซื้อ ก็ 'ใช้' ได้</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a href="#home" class="brand" data-nav="home">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <rect width="40" height="40" rx="12" fill="#064E3B"/>
+              <path d="M20 11.5L22 8.5H18L20 11.5ZM26 14L29.2 12.6L27.4 9.6L26 14ZM28.5 20L31.5 22V18L28.5 20ZM26 26L27.4 30.4L29.2 27.4L26 26ZM20 28.5L18 31.5H22L20 28.5ZM14 26L10.8 27.4L12.6 30.4L14 26ZM11.5 20L8.5 18V22L11.5 20ZM14 14L12.6 9.6L10.8 12.6L14 14Z" fill="#A3E635"/>
+              <circle cx="20" cy="20" r="7.5" stroke="#A3E635" stroke-width="2.8" fill="#022C22"/>
+              <circle cx="20" cy="20" r="2.8" fill="#FB923C"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>SHAREGEAR</strong>
+            <small>แชร์เกียร์</small>
+          </span>
+        </a>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#categories" class="nav-link" data-scroll="categoriesSection">หมวดหมู่</a>
+          <a href="#how-it-works" class="nav-link" data-scroll="howItWorksSection">วิธีการเช่า</a>
+          <a href="#catalog" class="nav-link" data-scroll="catalogSection">อุปกรณ์ให้เช่า</a>
+          <button class="nav-link nav-tab-btn hidden" id="navMyBookingsBtn" data-view="renter">การจอง &amp; KYC</button>
+          <button class="nav-link nav-tab-btn hidden" id="navOwnerBtn" data-view="owner">จัดการอุปกรณ์</button>
+          <button class="nav-link nav-tab-btn hidden" id="navAdminBtn" data-view="admin">แอดมินแดชบอร์ด</button>
+        </nav>
+
+        <div class="nav-actions" id="navActions">
+          <button class="btn btn-outline-lime btn-sm" id="listGearBtn">+ ลงปล่อยเช่าอุปกรณ์</button>
+          <button class="btn btn-white btn-sm" id="openAuthBtn">เข้าสู่ระบบ / สมัครสมาชิก</button>
+          <div class="user-pill hidden" id="userPill">
+            <span class="user-avatar" id="userAvatar">S</span>
+            <div class="user-meta">
+              <strong id="userNameDisplay">ผู้ใช้</strong>
+              <small id="userRoleDisplay">ผู้เช่า</small>
+            </div>
+            <button class="btn-icon-logout" id="logoutBtn" title="ออกจากระบบ">ออก</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="mainContent">
+      <!-- HOME VIEW -->
+      <div id="homeView">
+        <!-- HERO SECTION -->
+        <section class="hero" id="heroSection">
+          <div class="hero-glow"></div>
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                <span>ชีวิตง่ายกว่า กับการเข้าถึงอุปกรณ์คุณภาพ</span>
+              </div>
+              <h1 class="hero-title">
+                เปิดประสบการณ์ใหม่!<br />
+                ไม่ต้องซื้อ ก็ <span class="highlight-lime">'ใช้'</span> ได้
+              </h1>
+              <p class="hero-subtitle">
+                แพลตฟอร์มเช่ายืมอุปกรณ์คุณภาพแบบครบวงจร ทั้งสายแคมป์ปิ้ง กล้องโปร เครื่องมือช่าง และแฟชั่นออกงาน
+                พร้อมระบบตรวจสอบคิวว่างอัตโนมัติ ยืนยันตัวตน KYC และคุ้มครองค่ามัดจำ 100%
+              </p>
+
+              <div class="hero-stats">
+                <div class="stat-chip">
+                  <strong>4 หมวดหมู่หลัก</strong>
+                  <span>ครอบคลุมทุกไลฟ์สไตล์</span>
+                </div>
+                <div class="stat-chip">
+                  <strong>100% Escrow</strong>
+                  <span>คืนค่ามัดจำโปร่งใส</span>
+                </div>
+                <div class="stat-chip">
+                  <strong>ประหยัดสูงสุด 85%</strong>
+                  <span>เทียบกับการซื้อใหม่</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="hero-card-stack">
+                <div class="floating-badge top-left">
+                  <span class="badge-dot orange"></span>
+                  ประหยัด • รักษ์โลก • ลดขยะอิเล็กทรอนิกส์
+                </div>
+                <div class="hero-showcase-card">
+                  <img src="/assets/gear-camera.svg" alt="อุปกรณ์กล้องและเลนส์คุณภาพ" />
+                  <div class="showcase-info">
+                    <span class="tag-lime">ยอดนิยมอันดับ 1</span>
+                    <h3>Sony A7 IV + 24-70mm GM II</h3>
+                    <div class="showcase-price">
+                      <span>เริ่มต้น <strong>฿1,450</strong>/วัน</span>
+                      <span class="rating-pill">★ 5.0</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="floating-badge bottom-right">
+                  <span class="badge-dot lime"></span>
+                  เช็กคิวว่างแบบ Real-time
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SMART SEARCH BAR -->
+          <div class="container">
+            <form class="search-dock" id="heroSearchForm">
+              <div class="search-field">
+                <label for="searchCategory">หมวดหมู่อุปกรณ์</label>
+                <select id="searchCategory">
+                  <option value="all">ทุกหมวดหมู่</option>
+                  <option value="camping">อุปกรณ์แคมป์ปิ้ง</option>
+                  <option value="camera">กล้อง &amp; เลนส์</option>
+                  <option value="tools">เครื่องมือช่างเฉพาะทาง</option>
+                  <option value="fashion">แฟชั่น &amp; ชุดออกงาน</option>
+                </select>
+              </div>
+              <div class="search-field">
+                <label for="searchStartDate">วันที่รับอุปกรณ์</label>
+                <input type="date" id="searchStartDate" />
+              </div>
+              <div class="search-field">
+                <label for="searchEndDate">วันที่คืนอุปกรณ์</label>
+                <input type="date" id="searchEndDate" />
+              </div>
+              <div class="search-field">
+                <label for="searchLocation">พื้นที่รับ-ส่ง</label>
+                <select id="searchLocation">
+                  <option value="all">ทุกพื้นที่</option>
+                  <option value="กรุงเทพฯ">กรุงเทพฯ</option>
+                  <option value="เชียงใหม่">เชียงใหม่</option>
+                  <option value="ภูเก็ต">ภูเก็ต</option>
+                  <option value="ขอนแก่น">ขอนแก่น</option>
+                  <option value="ชลบุรี">ชลบุรี</option>
+                  <option value="นนทบุรี">นนทบุรี</option>
+                </select>
+              </div>
+              <div class="search-submit">
+                <button type="submit" class="btn btn-lime btn-lg full-width">
+                  จองเลย
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- 4 MAIN CATEGORIES -->
+        <section class="section" id="categoriesSection">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <span class="eyebrow">CATEGORIES</span>
+                <h2>4 หมวดหมู่หลักยอดนิยม</h2>
+              </div>
+              <button class="btn btn-ghost" id="resetFiltersBtn">ดูอุปกรณ์ทั้งหมด</button>
+            </div>
+            <div class="categories-grid" id="categoriesGrid">
+              <button class="category-card" data-category="camping">
+                <div class="cat-icon emerald">⛺</div>
+                <h3>อุปกรณ์แคมป์ปิ้ง</h3>
+                <p>ยืมได้ทุกอย่าง เที่ยวสนุกไม่ต้องกังวล</p>
+                <span class="cat-cta">เลือกดูอุปกรณ์ →</span>
+              </button>
+              <button class="category-card" data-category="camera">
+                <div class="cat-icon orange">📷</div>
+                <h3>กล้อง &amp; เลนส์</h3>
+                <p>ใช้เลนส์โปร ถ่ายรูปสวยจุใจ</p>
+                <span class="cat-cta">เลือกดูอุปกรณ์ →</span>
+              </button>
+              <button class="category-card" data-category="tools">
+                <div class="cat-icon lime">🛠️</div>
+                <h3>เครื่องมือช่างเฉพาะทาง</h3>
+                <p>ซ่อมแซม ต่อเติม ง่ายกว่าที่คิด</p>
+                <span class="cat-cta">เลือกดูอุปกรณ์ →</span>
+              </button>
+              <button class="category-card" data-category="fashion">
+                <div class="cat-icon emerald-soft">✨</div>
+                <h3>แฟชั่น &amp; ชุดออกงาน</h3>
+                <p>ลุคสวย มั่นใจ ทุกโอกาสสำคัญ</p>
+                <span class="cat-cta">เลือกดูอุปกรณ์ →</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- CATALOG SECTION -->
+        <section class="section section-alt" id="catalogSection">
+          <div class="container">
+            <div class="section-header catalog-header">
+              <div>
+                <span class="eyebrow">GEAR MARKETPLACE</span>
+                <h2>รายการอุปกรณ์พร้อมให้เช่า</h2>
+                <p class="section-sub" id="catalogFilterSummary">แสดงอุปกรณ์ทั้งหมดในระบบ</p>
+              </div>
+              <div class="catalog-controls">
+                <input type="search" id="keywordFilter" class="input-search" placeholder="ค้นหาชื่ออุปกรณ์, รุ่น, พื้นที่..." />
+              </div>
+            </div>
+
+            <div class="category-pills" id="categoryPills">
+              <button class="pill active" data-category="all">ทั้งหมด</button>
+              <button class="pill" data-category="camping">อุปกรณ์แคมป์ปิ้ง</button>
+              <button class="pill" data-category="camera">กล้อง &amp; เลนส์</button>
+              <button class="pill" data-category="tools">เครื่องมือช่างเฉพาะทาง</button>
+              <button class="pill" data-category="fashion">แฟชั่น &amp; ชุดออกงาน</button>
+            </div>
+
+            <div class="gear-grid" id="gearGrid">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </section>
+
+        <!-- 4 SERVICE HIGHLIGHTS -->
+        <section class="section" id="highlightsSection">
+          <div class="container">
+            <div class="section-header center">
+              <span class="eyebrow">WHY SHAREGEAR</span>
+              <h2>จุดเด่นบริการที่ทำให้ชีวิตคุณง่ายขึ้น</h2>
+              <p class="section-sub">ชีวิตง่ายกว่า กับการเข้าถึงอุปกรณ์คุณภาพ โดยไม่ต้องแบกรับภาระค่าใช้จ่ายเกินจำเป็น</p>
+            </div>
+            <div class="highlights-grid">
+              <div class="highlight-card">
+                <div class="hl-num">01</div>
+                <h3>ประหยัดค่าใช้จ่าย</h3>
+                <p>จ่ายเพียงค่าเช่ารายวันในราคาที่เข้าถึงได้ ไม่ต้องจ่ายเงินก้อนใหญ่เพื่อซื้ออุปกรณ์ที่ใช้เพียงไม่กี่ครั้ง</p>
+              </div>
+              <div class="highlight-card">
+                <div class="hl-num">02</div>
+                <h3>ลองก่อนซื้อ</h3>
+                <p>ทดลองใช้งานรุ่นที่สนใจในสถานการณ์จริงก่อนตัดสินใจลงทุนซื้อ ช่วยลดความเสี่ยงเลือกอุปกรณ์ไม่ตรงใจ</p>
+              </div>
+              <div class="highlight-card">
+                <div class="hl-num">03</div>
+                <h3>ไม่ต้องเก็บของ</h3>
+                <p>หมดปัญหาพื้นที่จัดเก็บในคอนโดหรือบ้าน พร้อมลดภาระการดูแลรักษา ซ่อมบำรุง และค่าเสื่อมราคา</p>
+              </div>
+              <div class="highlight-card">
+                <div class="hl-num">04</div>
+                <h3>เข้าถึงอุปกรณ์คุณภาพ</h3>
+                <p>อุปกรณ์ทุกชิ้นผ่านการตรวจสภาพจากผู้ให้เช่าที่ยืนยันตัวตน KYC แล้ว มั่นใจได้ในมาตรฐานและความปลอดภัย</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="section section-dark" id="howItWorksSection">
+          <div class="container">
+            <div class="section-header center light">
+              <span class="eyebrow lime">HOW IT WORKS</span>
+              <h2>ขั้นตอนการเช่าที่ง่าย ปลอดภัย และตรวจสอบได้</h2>
+            </div>
+            <div class="steps-grid">
+              <div class="step-card">
+                <span class="step-badge">1</span>
+                <h3>เลือกอุปกรณ์ &amp; เช็กปฏิทินว่าง</h3>
+                <p>ค้นหาอุปกรณ์ที่ต้องการ เลือกวันรับ-คืน ระบบจะป้องกันการจองซ้ำซ้อนและคำนวณค่าเช่า+ค่ามัดจำให้อัตโนมัติ</p>
+              </div>
+              <div class="step-card">
+                <span class="step-badge">2</span>
+                <h3>ยืนยันตัวตน KYC &amp; อัปโหลดสลิป</h3>
+                <p>ส่งภาพบัตรประชาชนเพื่อยืนยันตัวตน และโอนชำระยอดรวมพร้อมแนบสลิป (สถานะ: รอชำระเงิน)</p>
+              </div>
+              <div class="step-card">
+                <span class="step-badge">3</span>
+                <h3>อนุมัติ &amp; รับอุปกรณ์ใช้งาน</h3>
+                <p>แอดมินตรวจสอบสลิปและเปลี่ยนสถานะเป็น "ยืนยันการจอง" จากนั้นรับอุปกรณ์เข้าสู่สถานะ "กำลังใช้งาน"</p>
+              </div>
+              <div class="step-card">
+                <span class="step-badge">4</span>
+                <h3>คืนอุปกรณ์ &amp; รับค่ามัดจำคืน</h3>
+                <p>ส่งคืนอุปกรณ์ตามกำหนด เมื่อตรวจรับครบถ้วน ระบบจะปรับเป็น "คืนของเรียบร้อย (คืนค่ามัดจำ)" ทันที</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- RENTER PORTAL VIEW -->
+      <section class="dashboard-view hidden" id="renterView">
+        <div class="container">
+          <div class="dash-header">
+            <div>
+              <span class="eyebrow">RENTER PORTAL</span>
+              <h2>การจองของฉัน &amp; ยืนยันตัวตน (KYC)</h2>
+            </div>
+            <button class="btn btn-outline-emerald" data-view="home">← กลับหน้าหลัก</button>
+          </div>
+
+          <div class="renter-layout">
+            <!-- KYC CARD -->
+            <div class="panel kyc-panel" id="kycPanel">
+              <!-- Populated by JS -->
+            </div>
+
+            <!-- MY BOOKINGS -->
+            <div class="panel">
+              <div class="panel-header">
+                <h3>รายการเช่าของฉัน</h3>
+                <span class="badge-count" id="myBookingsCount">0 รายการ</span>
+              </div>
+              <div id="myBookingsList" class="booking-list">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- OWNER PORTAL VIEW -->
+      <section class="dashboard-view hidden" id="ownerView">
+        <div class="container">
+          <div class="dash-header">
+            <div>
+              <span class="eyebrow">OWNER INVENTORY</span>
+              <h2>จัดการสินค้าปล่อยเช่า &amp; คิวจอง</h2>
+            </div>
+            <div class="dash-actions">
+              <button class="btn btn-lime" id="openCreateGearBtn">+ เพิ่มอุปกรณ์ปล่อยเช่า</button>
+              <button class="btn btn-outline-emerald" data-view="home">← กลับหน้าหลัก</button>
+            </div>
+          </div>
+
+          <div class="owner-tabs">
+            <button class="tab-btn active" data-owner-tab="inventory">รายการอุปกรณ์ของฉัน</button>
+            <button class="tab-btn" data-owner-tab="bookings">คิวการจองอุปกรณ์ของฉัน</button>
+          </div>
+
+          <div id="ownerInventoryTab" class="panel">
+            <div id="ownerGearList" class="owner-gear-grid"></div>
+          </div>
+
+          <div id="ownerBookingsTab" class="panel hidden">
+            <div id="ownerBookingsList" class="booking-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADMIN DASHBOARD VIEW -->
+      <section class="dashboard-view hidden" id="adminView">
+        <div class="container">
+          <div class="dash-header">
+            <div>
+              <span class="eyebrow">ADMIN CONTROL CENTER</span>
+              <h2>แดชบอร์ดผู้ดูแลระบบ SHAREGEAR</h2>
+            </div>
+            <button class="btn btn-outline-emerald" data-view="home">← กลับหน้าหลัก</button>
+          </div>
+
+          <div class="admin-tabs">
+            <button class="tab-btn active" data-admin-tab="overview">ภาพรวมระบบ</button>
+            <button class="tab-btn" data-admin-tab="bookings">จัดการการจอง &amp; อนุมัติสลิป</button>
+            <button class="tab-btn" data-admin-tab="kyc">อนุมัติ KYC สมาชิก</button>
+          </div>
+
+          <!-- ADMIN OVERVIEW -->
+          <div id="adminOverviewTab">
+            <div class="kpi-grid" id="adminKpiGrid"></div>
+            <div class="admin-charts-grid">
+              <div class="panel">
+                <h3>สัดส่วนสถานะการจอง</h3>
+                <div id="adminStatusChart" class="chart-bars"></div>
+              </div>
+              <div class="panel">
+                <h3>รายได้ค่าเช่าแยกตามหมวดหมู่</h3>
+                <div id="adminCategoryChart" class="chart-bars"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADMIN BOOKINGS -->
+          <div id="adminBookingsTab" class="panel hidden">
+            <div class="panel-header">
+              <h3>รายการจองทั้งหมดในระบบ</h3>
+              <select id="adminBookingFilter" class="select-compact">
+                <option value="all">ทุกสถานะ</option>
+                <option value="pending_payment">รอชำระเงิน</option>
+                <option value="confirmed">ยืนยันการจอง</option>
+                <option value="active">กำลังใช้งาน</option>
+                <option value="completed">คืนของเรียบร้อย (คืนค่ามัดจำ)</option>
+                <option value="cancelled">ยกเลิก</option>
+              </select>
+            </div>
+            <div id="adminBookingsList" class="booking-list"></div>
+          </div>
+
+          <!-- ADMIN KYC -->
+          <div id="adminKycTab" class="panel hidden">
+            <div class="panel-header">
+              <h3>ตรวจสอบและอนุมัติยืนยันตัวตน (KYC)</h3>
+              <select id="adminKycFilter" class="select-compact">
+                <option value="all">ทั้งหมด</option>
+                <option value="pending">รอตรวจสอบ (Pending)</option>
+                <option value="approved">อนุมัติแล้ว (Approved)</option>
+                <option value="rejected">ไม่ผ่าน (Rejected)</option>
+                <option value="unverified">ยังไม่ส่งเอกสาร</option>
+              </select>
+            </div>
+            <div id="adminKycList" class="kyc-admin-grid"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-logo" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+                <rect width="40" height="40" rx="12" fill="#065F46"/>
+                <circle cx="20" cy="20" r="8" stroke="#A3E635" stroke-width="3"/>
+                <circle cx="20" cy="20" r="3" fill="#FB923C"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>SHAREGEAR</strong>
+              <small>แชร์เกียร์</small>
+            </span>
+          </div>
+          <p class="footer-slogan">"เปิดประสบการณ์ใหม่! ไม่ต้องซื้อ ก็ 'ใช้' ได้"</p>
+          <p class="footer-sub">"ชีวิตง่ายกว่า กับการเข้าถึงอุปกรณ์คุณภาพ"</p>
+          <div class="app-badges">
+            <button class="store-btn" data-store="App Store">
+              <small>Download on the</small>
+              <strong>App Store</strong>
+            </button>
+            <button class="store-btn" data-store="Google Play">
+              <small>GET IT ON</small>
+              <strong>Google Play</strong>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>หมวดหมู่อุปกรณ์</h4>
+          <ul>
+            <li><a href="#catalog" data-cat-jump="camping">อุปกรณ์แคมป์ปิ้ง</a></li>
+            <li><a href="#catalog" data-cat-jump="camera">กล้อง &amp; เลนส์</a></li>
+            <li><a href="#catalog" data-cat-jump="tools">เครื่องมือช่างเฉพาะทาง</a></li>
+            <li><a href="#catalog" data-cat-jump="fashion">แฟชั่น &amp; ชุดออกงาน</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ช่องทางติดต่อ</h4>
+          <ul class="contact-list">
+            <li><strong>LINE:</strong> @ShareGearTH</li>
+            <li><strong>Facebook:</strong> @ShareGearTH</li>
+            <li><strong>เว็บไซต์:</strong> www.sharegear.co</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>© 2026 SHAREGEAR (แชร์เกียร์) — Sustainable Equipment Sharing Platform</span>
+          <span class="dev-credit">ผู้พัฒนา: นายกรกวรรษ เจตน์ดี ชั้น ม.5/12 เลขที่ 19</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MODAL BACKDROP -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-dialog" id="modalDialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalCloseBtn" aria-label="ปิดหน้าต่าง">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

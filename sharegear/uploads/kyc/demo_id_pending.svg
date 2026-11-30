@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="320" rx="18" fill="url(#bg)" stroke="#065f46" stroke-width="3"/>
+  <rect x="0" y="0" width="520" height="58" rx="18" fill="#064e3b"/>
+  <text x="24" y="36" fill="#a3e635" font-family="sans-serif" font-size="18" font-weight="bold">THAI NATIONAL ID CARD (SAMPLE KYC)</text>
+  <rect x="28" y="84" width="120" height="148" rx="12" fill="#bbf7d0" stroke="#047857" stroke-width="2"/>
+  <circle cx="88" cy="134" r="28" fill="#065f46"/>
+  <path d="M48 214 C48 180, 128 180, 128 214" fill="#065f46"/>
+  <text x="172" y="106" fill="#064e3b" font-family="sans-serif" font-size="15" font-weight="bold">เลขประจำตัว: 1-1004-00982-45-1</text>
+  <text x="172" y="140" fill="#0f172a" font-family="sans-serif" font-size="18" font-weight="bold">ชื่อ-สกุล: น.ส. พิมพ์ชนก รักษ์โลก</text>
+  <text x="172" y="172" fill="#334155" font-family="sans-serif" font-size="14">วันเกิด: 14 พ.ค. 2541</text>
+  <text x="172" y="204" fill="#334155" font-family="sans-serif" font-size="14">ที่อยู่: เขตวัฒนา กรุงเทพมหานคร</text>
+  <rect x="172" y="232" width="310" height="36" rx="8" fill="#ecfdf5" stroke="#84cc16"/>
+  <text x="188" y="255" fill="#065f46" font-family="sans-serif" font-size="13" font-weight="bold">เอกสารตัวอย่างสำหรับทดสอบระบบอนุมัติ KYC</text>
+</svg>

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: sharegear
+    runtime: python
+    buildCommand: ""
+    startCommand: HOST=0.0.0.0 python server.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

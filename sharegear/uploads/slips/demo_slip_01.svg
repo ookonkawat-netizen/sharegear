@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520">
+  <rect width="420" height="520" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="0" y="0" width="420" height="84" rx="20" fill="#064e3b"/>
+  <text x="210" y="38" text-anchor="middle" fill="#a3e635" font-family="sans-serif" font-size="20" font-weight="bold">SHAREGEAR PAY</text>
+  <text x="210" y="64" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="13">สลิปโอนเงินพร้อมเพย์ (ตัวอย่างตรวจสอบ)</text>
+  <circle cx="210" cy="136" r="28" fill="#dcfce7" stroke="#84cc16" stroke-width="3"/>
+  <path d="M196 136 L206 146 L226 124" fill="none" stroke="#065f46" stroke-width="4" stroke-linecap="round"/>
+  <text x="210" y="190" text-anchor="middle" fill="#064e3b" font-family="sans-serif" font-size="22" font-weight="bold">โอนเงินสำเร็จ</text>
+  <text x="210" y="220" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="13">Ref: SG-2026-884192</text>
+  <line x1="36" y1="246" x2="384" y2="246" stroke="#e2e8f0" stroke-dasharray="6 4"/>
+  <text x="40" y="284" fill="#64748b" font-family="sans-serif" font-size="14">ผู้โอน</text>
+  <text x="380" y="284" text-anchor="end" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold">คุณธนวัฒน์ สุขสันต์</text>
+  <text x="40" y="320" fill="#64748b" font-family="sans-serif" font-size="14">ผู้รับเงิน</text>
+  <text x="380" y="320" text-anchor="end" fill="#064e3b" font-family="sans-serif" font-size="14" font-weight="bold">บจก. แชร์เกียร์ เอสโครว์</text>
+  <text x="40" y="356" fill="#64748b" font-family="sans-serif" font-size="14">จำนวนเงิน</text>
+  <text x="380" y="356" text-anchor="end" fill="#ea580c" font-family="sans-serif" font-size="20" font-weight="bold">฿ 4,350.00</text>
+  <rect x="36" y="400" width="348" height="80" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="210" y="434" text-anchor="middle" fill="#065f46" font-family="sans-serif" font-size="13" font-weight="bold">ระบบ Escrow คุ้มครองค่ามัดจำ 100%</text>
+  <text x="210" y="458" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12">คืนค่ามัดจำอัตโนมัติเมื่อคืนอุปกรณ์ครบถ้วน</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#022c22"/>
+  <circle cx="300" cy="200" r="140" fill="#84cc16" opacity="0.12"/>
+  <rect x="165" y="130" width="220" height="82" rx="18" fill="#047857" stroke="#a3e635" stroke-width="4"/>
+  <rect x="385" y="152" width="75" height="38" rx="6" fill="#334155"/>
+  <rect x="460" y="165" width="58" height="12" rx="4" fill="#cbd5e1"/>
+  <path d="M210 212 L190 305 L245 305 L260 212 Z" fill="#1e293b" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="170" y="295" width="115" height="36" rx="10" fill="#fb923c"/>
+  <rect x="24" y="24" rx="12" width="165" height="34" fill="#a3e635"/>
+  <text x="106" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#022c22">HEAVY DUTY 18V</text>
+</svg>

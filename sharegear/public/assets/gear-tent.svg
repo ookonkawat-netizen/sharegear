@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+    <linearGradient id="tent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#sky)"/>
+  <circle cx="480" cy="90" r="42" fill="#fb923c" opacity="0.85"/>
+  <path d="M0 300 Q150 240 310 295 T600 280 L600 400 L0 400 Z" fill="#064e3b"/>
+  <path d="M110 315 L290 125 L470 315 Z" fill="url(#tent)" stroke="#022c22" stroke-width="4"/>
+  <path d="M290 125 L350 315 L470 315 Z" fill="#f59e0b" opacity="0.35"/>
+  <path d="M250 315 L290 210 L330 315 Z" fill="#064e3b"/>
+  <circle cx="290" cy="268" r="10" fill="#a3e635"/>
+  <path d="M75 315 L110 315 M470 315 L505 315" stroke="#a3e635" stroke-width="4" stroke-linecap="round"/>
+  <rect x="24" y="24" rx="12" width="160" height="34" fill="#a3e635"/>
+  <text x="104" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#022c22">CAMPING GEAR</text>
+</svg>
